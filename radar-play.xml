@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Radar Play · el deporte de Alicante</title>
+    <link>https://go.ivoox.com/sq/3263197</link>
+    <language>es-ES</language>
+    <description>Radar Play · el deporte de Alicante. En pocos minutos, todo lo que está pasando y todo lo que va a pasar en las próximas horas con tu equipo: Hércules CF, HLA Alicante, Horneo Alicante y CF Intercity. Titulares, previas y las palabras de los entrenadores, con Pepe y Marta. Episodio nuevo cada viernes y cada lunes.</description>
+    <itunes:summary>Radar Play · el deporte de Alicante. En pocos minutos, todo lo que está pasando y todo lo que va a pasar en las próximas horas con tu equipo: Hércules CF, HLA Alicante, Horneo Alicante y CF Intercity. Titulares, previas y las palabras de los entrenadores, con Pepe y Marta. Episodio nuevo cada viernes y cada lunes.</itunes:summary>
+    <itunes:author>Pepe y Marta</itunes:author>
+    <itunes:owner>
+      <itunes:name>Radar Play</itunes:name>
+      <itunes:email>deportecf@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Sports"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://static-1.ivoox.com/canales/7/0/4/0/70401ecfe037716e0b02a5b38de4a0cf_XXL.jpg"/>
+    <image>
+      <url>https://static-1.ivoox.com/canales/7/0/4/0/70401ecfe037716e0b02a5b38de4a0cf_XXL.jpg</url>
+      <title>Radar Play · el deporte de Alicante</title>
+      <link>https://go.ivoox.com/sq/3263197</link>
+    </image>
+    <lastBuildDate>Fri, 11 Dec 2026 15:56:49 +0000</lastBuildDate>
+    <item>
+      <title>Radar Play episodio 1: un fin de semana que puede cambiarlo todo</title>
+      <description>Pepe y Marta te cuentan qué está pasando y qué va a pasar en las próximas horas con tu equipo: Hércules, Horneo, HLA e Intercity. Dale al play a tu equipo.</description>
+      <itunes:summary>Pepe y Marta te cuentan qué está pasando y qué va a pasar en las próximas horas con tu equipo: Hércules, Horneo, HLA e Intercity. Dale al play a tu equipo.</itunes:summary>
+      <itunes:author>Pepe y Marta</itunes:author>
+      <itunes:duration>7:20</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <pubDate>Fri, 11 Dec 2026 12:51:59 +0000</pubDate>
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/1414474088426316/504fe4c2-9e16-48ca-8157-3739181c49ff/ep-2503d238-1c2b-416f-8291-5172f296d51e.mp3</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1414474088426316/504fe4c2-9e16-48ca-8157-3739181c49ff/ep-2503d238-1c2b-416f-8291-5172f296d51e.mp3" length="7071870" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
